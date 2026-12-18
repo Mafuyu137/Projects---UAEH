@@ -1,0 +1,95 @@
+<svg width="2172" height="515" viewBox="0 0 2172 515" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#252431" />
+      <stop offset="100%" stop-color="#362C54" />
+    </linearGradient>
+    <linearGradient id="borderAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#493D70" />
+      <stop offset="50%" stop-color="#8888CC" />
+      <stop offset="100%" stop-color="#83BCEB" />
+    </linearGradient>
+    <linearGradient id="barG" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#83BCEB" />
+      <stop offset="100%" stop-color="#8888CC" />
+    </linearGradient>
+    <linearGradient id="tagHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#362C54" />
+      <stop offset="100%" stop-color="#493D70" />
+    </linearGradient>
+  </defs>
+
+  
+  <text x="16" y="48" font-family="Fira Code, monospace" font-size="40" font-weight="bold" fill="#D8D9E5">
+    <tspan fill="#83BCEB">✦</tspan> Games
+  </text>
+
+  
+  <rect x="2" y="76" width="2168" height="106" rx="14" fill="url(#bgCard)" stroke="url(#borderAccent)" stroke-width="2.5" />
+  <rect x="38" y="96" width="7" height="66" rx="3.5" fill="url(#barG)" />
+  <text x="82" y="139" font-family="Georgia, serif" font-style="italic" font-size="31" fill="#D8D9E5" letter-spacing="0.4">
+    Adonde quiera que vayas, lo que sea que te depare la vida... En las estrellas del cielo siempre habrá un lugar para ti.
+  </text>
+  <text x="2096" y="137" font-family="Fira Code, monospace" font-size="26" fill="#83BCEB" text-anchor="middle">
+    ✦
+    <animate attributeName="opacity" values="0.25;1;0.25" dur="2.8s" repeatCount="indefinite" />
+  </text>
+  <circle cx="2056" cy="114" r="3" fill="#D8D9E5">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2.1s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="2122" cy="150" r="2.5" fill="#8888CC">
+    <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.4s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <text x="16" y="232" font-family="Fira Code, monospace" font-size="27" fill="#D8D9E5" opacity="0.82">
+    No son muchos, pero qué tal si coincidimos en algo uwu
+  </text>
+
+  
+  
+  <g transform="translate(2, 268)">
+    
+    <rect x="0" y="0" width="414" height="96" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
+    <text x="207" y="57" font-family="Fira Code, monospace" font-size="24" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Genshin Impact</text>
+
+    
+    <rect x="438" y="0" width="414" height="96" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
+    <text x="645" y="57" font-family="Fira Code, monospace" font-size="24" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Zenless Zone Zero</text>
+
+    
+    <rect x="876" y="0" width="414" height="96" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
+    <text x="1083" y="57" font-family="Fira Code, monospace" font-size="24" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Honkai: Star Rail</text>
+
+    
+    <rect x="1314" y="0" width="414" height="96" rx="12" fill="#362C54" stroke="#83BCEB" stroke-width="2.5" />
+    <text x="1521" y="57" font-family="Fira Code, monospace" font-size="25" font-weight="bold" fill="#83BCEB" text-anchor="middle">✦ Project SEKAI</text>
+
+    
+    <rect x="1752" y="0" width="414" height="96" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
+    <text x="1959" y="57" font-family="Fira Code, monospace" font-size="23" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Mortal Kombat 11 / 1</text>
+  </g>
+
+  
+  <g transform="translate(2, 388)">
+    
+    <rect x="0" y="0" width="414" height="96" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
+    <text x="207" y="57" font-family="Fira Code, monospace" font-size="24" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Minecraft</text>
+
+    
+    <rect x="438" y="0" width="414" height="96" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
+    <text x="645" y="57" font-family="Fira Code, monospace" font-size="23" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Dragon Ball FighterZ</text>
+
+    
+    <rect x="876" y="0" width="414" height="96" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
+    <text x="1083" y="57" font-family="Fira Code, monospace" font-size="24" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Brawl Stars</text>
+
+    
+    <rect x="1314" y="0" width="414" height="96" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
+    <text x="1521" y="57" font-family="Fira Code, monospace" font-size="24" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Clash Royale</text>
+
+    
+    <rect x="1752" y="0" width="414" height="96" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
+    <text x="1959" y="57" font-family="Fira Code, monospace" font-size="24" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Skullgirls</text>
+  </g>
+</svg>
