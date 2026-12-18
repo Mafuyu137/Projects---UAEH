@@ -1,0 +1,41 @@
+<svg width="2172" height="285" viewBox="0 0 2172 285" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgAbout" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#252431" />
+      <stop offset="100%" stop-color="#362C54" />
+    </linearGradient>
+    <linearGradient id="borderAbout" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#493D70" />
+      <stop offset="50%" stop-color="#8888CC" />
+      <stop offset="100%" stop-color="#83BCEB" />
+    </linearGradient>
+    <linearGradient id="barAbout" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#83BCEB" />
+      <stop offset="100%" stop-color="#8888CC" />
+    </linearGradient>
+  </defs>
+
+  
+  <line x1="2" y1="42" x2="860" y2="42" stroke="url(#borderAbout)" stroke-width="2.5" opacity="0.65" />
+  <text x="1086" y="55" font-family="Fira Code, monospace" font-size="44" font-weight="bold" fill="none" stroke="#1E1E1E" stroke-width="9" stroke-linejoin="round" text-anchor="middle">
+    “ about me ”
+  </text>
+  <text x="1086" y="55" font-family="Fira Code, monospace" font-size="44" font-weight="bold" fill="#D8D9E5" text-anchor="middle">
+    <tspan fill="#83BCEB">“</tspan> about me <tspan fill="#83BCEB">”</tspan>
+  </text>
+  <line x1="1312" y1="42" x2="2170" y2="42" stroke="url(#borderAbout)" stroke-width="2.5" opacity="0.65" />
+
+  
+  <rect x="2" y="92" width="2168" height="178" rx="16" fill="url(#bgAbout)" stroke="url(#borderAbout)" stroke-width="2.5" />
+  <rect x="42" y="122" width="7" height="118" rx="3.5" fill="url(#barAbout)" />
+
+  <text x="88" y="166" font-family="Fira Code, monospace" font-size="31" fill="#D8D9E5">
+    Estudiante en el 4to semestre (Ene/27) de la Licenciatura en Ciencias Computacionales,
+  </text>
+  <text x="88" y="218" font-family="Fira Code, monospace" font-size="31" fill="#D8D9E5">
+    aficionado de la Programación Competitiva donde espero clasificar en más de una nacional.
+  </text>
+  <text x="1720" y="218" font-family="Fira Code, monospace" font-size="27" fill="#8888CC">
+    · anime &amp; no reggaeton uwu ·
+  </text>
+</svg>
