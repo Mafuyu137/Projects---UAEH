@@ -1,0 +1,59 @@
+<svg width="2172" height="330" viewBox="0 0 2172 330" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgQuote" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#252431" />
+      <stop offset="100%" stop-color="#362C54" />
+    </linearGradient>
+    <linearGradient id="borderQuote" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#493D70" />
+      <stop offset="50%" stop-color="#8888CC" />
+      <stop offset="100%" stop-color="#83BCEB" />
+    </linearGradient>
+    <linearGradient id="barLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#83BCEB" />
+      <stop offset="50%" stop-color="#8888CC" />
+      <stop offset="100%" stop-color="#493D70" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="2" y="2" width="2168" height="326" rx="18" fill="url(#bgQuote)" stroke="url(#borderQuote)" stroke-width="3" />
+
+  
+  <rect x="52" y="42" width="8" height="246" rx="4" fill="url(#barLeft)" />
+
+  
+  <text x="96" y="102" font-family="Georgia, serif" font-size="88" fill="#8888CC" opacity="0.45">“</text>
+
+  
+  <text x="2092" y="68" font-family="Fira Code, monospace" font-size="26" fill="#83BCEB" text-anchor="middle">
+    ✦
+    <animate attributeName="opacity" values="0.25;0.95;0.25" dur="3s" repeatCount="indefinite" />
+  </text>
+  <circle cx="2048" cy="46" r="3" fill="#D8D9E5">
+    <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="2116" cy="96" r="2.5" fill="#8888CC">
+    <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.6s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <text x="150" y="96" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#D8D9E5" letter-spacing="0.5">
+    A lo largo del tiempo, toda vida crece, se desarrolla y se desgasta sin importar qué, pero... no solo la vida,
+  </text>
+  <text x="150" y="148" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#D8D9E5" letter-spacing="0.5">
+    todo nuestro alrededor está sometido al mismo destino; incluso la piedra más sólida terminará cayendo ante
+  </text>
+  <text x="150" y="200" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#D8D9E5" letter-spacing="0.5">
+    la erosión. Al final, con el paso de los milenios, lo que parecía estar escrito en piedra solo será un fugaz
+  </text>
+  <text x="150" y="252" font-family="Georgia, serif" font-style="italic" font-size="34" fill="#D8D9E5" letter-spacing="0.5">
+    momento de la eternidad que tal vez nadie llegue a conocer.
+  </text>
+
+  
+  <line x1="1810" y1="274" x2="1910" y2="274" stroke="#8888CC" stroke-width="2" opacity="0.6" />
+  <text x="1932" y="284" font-family="Fira Code, monospace" font-size="30" fill="#83BCEB" letter-spacing="2">
+    Zhongli
+  </text>
+</svg>
