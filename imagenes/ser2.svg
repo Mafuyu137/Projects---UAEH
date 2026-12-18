@@ -1,0 +1,165 @@
+<svg width="2172" height="1010" viewBox="0 0 2172 1010" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tagHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#362C54" />
+      <stop offset="100%" stop-color="#493D70" />
+    </linearGradient>
+  </defs>
+
+  
+  <text x="14" y="62" font-family="Fira Code, monospace" font-size="52" font-weight="bold" fill="none" stroke="#1E1E1E" stroke-width="10" stroke-linejoin="round">
+    ✦ Series
+  </text>
+  <text x="14" y="62" font-family="Fira Code, monospace" font-size="52" font-weight="bold" fill="#D8D9E5">
+    <tspan fill="#83BCEB">✦</tspan> Series
+  </text>
+
+  
+  <text x="14" y="118" font-family="Fira Code, monospace" font-size="34" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">
+    Y qué si la página no es para eso?, òwó
+  </text>
+  <text x="14" y="118" font-family="Fira Code, monospace" font-size="34" fill="#D8D9E5">
+    Y qué si la página no es para eso?, òwó
+  </text>
+
+  
+  <g transform="translate(2, 156)">
+    <rect x="0" y="0" width="706" height="114" rx="14" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2.5" />
+    <text x="353" y="68" font-family="Fira Code, monospace" font-size="35" font-weight="bold" fill="#D8D9E5" text-anchor="middle">✦ Steven Universe</text>
+
+    <rect x="730" y="0" width="706" height="114" rx="14" fill="#362C54" stroke="#83BCEB" stroke-width="2.5" />
+    <text x="1083" y="68" font-family="Fira Code, monospace" font-size="35" font-weight="bold" fill="#83BCEB" text-anchor="middle">✦ Classroom of the Elite</text>
+
+    <rect x="1460" y="0" width="706" height="114" rx="14" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2.5" />
+    <text x="1813" y="68" font-family="Fira Code, monospace" font-size="35" font-weight="bold" fill="#D8D9E5" text-anchor="middle">✦ Sword Art Online</text>
+  </g>
+
+  
+  <text x="14" y="334" font-family="Fira Code, monospace" font-size="28" fill="none" stroke="#1E1E1E" stroke-width="7" stroke-linejoin="round">
+    · series &amp; animación ·
+  </text>
+  <text x="14" y="334" font-family="Fira Code, monospace" font-size="28" fill="#8888CC">
+    · series &amp; animación ·
+  </text>
+
+  
+  <g transform="translate(2, 368)">
+    
+    <g transform="translate(0, 0)">
+      <text x="207" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Gravity Falls</text>
+      <text x="207" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Gravity Falls</text>
+      <line x1="62" y1="62" x2="352" y2="62" stroke="#493D70" stroke-width="2" />
+
+      <text x="645" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Miraculous</text>
+      <text x="645" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Miraculous</text>
+      <line x1="510" y1="62" x2="780" y2="62" stroke="#8888CC" stroke-width="2" />
+
+      <text x="1083" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Un Show Más</text>
+      <text x="1083" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Un Show Más</text>
+      <line x1="948" y1="62" x2="1218" y2="62" stroke="#493D70" stroke-width="2" />
+
+      <text x="1521" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Hora de Aventura</text>
+      <text x="1521" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Hora de Aventura</text>
+      <line x1="1356" y1="62" x2="1686" y2="62" stroke="#8888CC" stroke-width="2" />
+
+      <text x="1959" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Gumball</text>
+      <text x="1959" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Gumball</text>
+      <line x1="1864" y1="62" x2="2054" y2="62" stroke="#493D70" stroke-width="2" />
+    </g>
+
+    
+    <g transform="translate(0, 96)">
+      <text x="261" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Escandalosos</text>
+      <text x="261" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Escandalosos</text>
+      <line x1="126" y1="62" x2="396" y2="62" stroke="#8888CC" stroke-width="2" />
+
+      <text x="808" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Ben 10</text>
+      <text x="808" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Ben 10</text>
+      <line x1="728" y1="62" x2="888" y2="62" stroke="#493D70" stroke-width="2" />
+
+      <text x="1355" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Infinity Train</text>
+      <text x="1355" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Infinity Train</text>
+      <line x1="1205" y1="62" x2="1505" y2="62" stroke="#8888CC" stroke-width="2" />
+
+      <text x="1902" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Malcolm en el Medio</text>
+      <text x="1902" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Malcolm en el Medio</text>
+      <line x1="1702" y1="62" x2="2102" y2="62" stroke="#493D70" stroke-width="2" />
+    </g>
+  </g>
+
+  
+  <text x="14" y="602" font-family="Fira Code, monospace" font-size="28" fill="none" stroke="#1E1E1E" stroke-width="7" stroke-linejoin="round">
+    · anime ·
+  </text>
+  <text x="14" y="602" font-family="Fira Code, monospace" font-size="28" fill="#83BCEB">
+    · anime ·
+  </text>
+
+  
+  <g transform="translate(2, 636)">
+    
+    <g transform="translate(0, 0)">
+      <text x="261" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Death Note</text>
+      <text x="261" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Death Note</text>
+      <line x1="146" y1="62" x2="376" y2="62" stroke="#493D70" stroke-width="2" />
+
+      <text x="808" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Re:Zero</text>
+      <text x="808" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Re:Zero</text>
+      <line x1="723" y1="62" x2="893" y2="62" stroke="#8888CC" stroke-width="2" />
+
+      <text x="1355" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Black Clover</text>
+      <text x="1355" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Black Clover</text>
+      <line x1="1220" y1="62" x2="1490" y2="62" stroke="#493D70" stroke-width="2" />
+
+      <text x="1902" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">My Hero Academia</text>
+      <text x="1902" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">My Hero Academia</text>
+      <line x1="1727" y1="62" x2="2077" y2="62" stroke="#8888CC" stroke-width="2" />
+    </g>
+
+    
+    <g transform="translate(0, 96)">
+      <text x="261" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Iruma-kun</text>
+      <text x="261" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Iruma-kun</text>
+      <line x1="156" y1="62" x2="366" y2="62" stroke="#8888CC" stroke-width="2" />
+
+      <text x="808" y="42" font-family="Fira Code, monospace" font-size="29" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Kaguya-sama: Love is War</text>
+      <text x="808" y="42" font-family="Fira Code, monospace" font-size="29" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Kaguya-sama: Love is War</text>
+      <line x1="578" y1="62" x2="1038" y2="62" stroke="#493D70" stroke-width="2" />
+
+      <text x="1355" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Dr. Stone</text>
+      <text x="1355" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Dr. Stone</text>
+      <line x1="1250" y1="62" x2="1460" y2="62" stroke="#8888CC" stroke-width="2" />
+
+      <text x="1902" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Jujutsu Kaisen</text>
+      <text x="1902" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Jujutsu Kaisen</text>
+      <line x1="1752" y1="62" x2="2052" y2="62" stroke="#493D70" stroke-width="2" />
+    </g>
+
+    
+    <g transform="translate(0, 192)">
+      <text x="261" y="42" font-family="Fira Code, monospace" font-size="29" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Assassination Classroom</text>
+      <text x="261" y="42" font-family="Fira Code, monospace" font-size="29" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Assassination Classroom</text>
+      <line x1="41" y1="62" x2="481" y2="62" stroke="#493D70" stroke-width="2" />
+
+      <text x="808" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Zombieland Saga</text>
+      <text x="808" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Zombieland Saga</text>
+      <line x1="653" y1="62" x2="963" y2="62" stroke="#8888CC" stroke-width="2" />
+
+      <text x="1355" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Chainsaw Man</text>
+      <text x="1355" y="42" font-family="Fira Code, monospace" font-size="31" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Chainsaw Man</text>
+      <line x1="1220" y1="62" x2="1490" y2="62" stroke="#493D70" stroke-width="2" />
+
+      <text x="1902" y="42" font-family="Fira Code, monospace" font-size="29" font-weight="bold" text-anchor="middle" fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Vivy: Fluorite Eye's Song</text>
+      <text x="1902" y="42" font-family="Fira Code, monospace" font-size="29" font-weight="bold" text-anchor="middle" fill="#D8D9E5">Vivy: Fluorite Eye's Song</text>
+      <line x1="1672" y1="62" x2="2132" y2="62" stroke="#8888CC" stroke-width="2" />
+    </g>
+  </g>
+
+  
+  <text x="14" y="968" font-family="Fira Code, monospace" font-size="28" fill="none" stroke="#1E1E1E" stroke-width="7" stroke-linejoin="round">
+    · obvio hay más, pero al menos son las principales ·
+  </text>
+  <text x="14" y="968" font-family="Fira Code, monospace" font-size="28" fill="#8888CC">
+    · obvio hay más, pero al menos son las principales ·
+  </text>
+</svg>
