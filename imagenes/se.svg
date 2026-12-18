@@ -49,33 +49,33 @@
   
   <g transform="translate(2, 360)">
     <rect x="0" y="0" width="414" height="90" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
-    <text x="207" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Gravity Falls</text>
+    <text x="207" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Gravity Falls</text>
 
     <rect x="438" y="0" width="414" height="90" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
-    <text x="645" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Miraculous</text>
+    <text x="645" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Miraculous</text>
 
     <rect x="876" y="0" width="414" height="90" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
-    <text x="1083" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Un Show Más</text>
+    <text x="1083" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Un Show Más</text>
 
     <rect x="1314" y="0" width="414" height="90" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
-    <text x="1521" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Hora de Aventura</text>
+    <text x="1521" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Hora de Aventura</text>
 
     <rect x="1752" y="0" width="414" height="90" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
-    <text x="1959" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Gumball</text>
+    <text x="1959" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Gumball</text>
   </g>
 
   <g transform="translate(2, 470)">
     <rect x="0" y="0" width="523" height="90" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
-    <text x="261" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Escandalosos</text>
+    <text x="261" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Escandalosos</text>
 
     <rect x="547" y="0" width="523" height="90" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
-    <text x="808" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Ben 10</text>
+    <text x="808" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Ben 10</text>
 
     <rect x="1094" y="0" width="523" height="90" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
-    <text x="1355" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Infinity Train</text>
+    <text x="1355" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Infinity Train</text>
 
     <rect x="1641" y="0" width="523" height="90" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
-    <text x="1902" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Malcolm en el Medio</text>
+    <text x="1902" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Malcolm en el Medio</text>
   </g>
 
   
@@ -89,30 +89,30 @@
   
   <g transform="translate(2, 652)">
     <rect x="0" y="0" width="523" height="90" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
-    <text x="261" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Death Note</text>
+    <text x="261" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Death Note</text>
 
     <rect x="547" y="0" width="523" height="90" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
-    <text x="808" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Re:Zero</text>
+    <text x="808" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Re:Zero</text>
 
     <rect x="1094" y="0" width="523" height="90" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
-    <text x="1355" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Black Clover</text>
+    <text x="1355" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Black Clover</text>
 
     <rect x="1641" y="0" width="523" height="90" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
-    <text x="1902" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">My Hero Academia</text>
+    <text x="1902" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">My Hero Academia</text>
   </g>
 
   <g transform="translate(2, 762)">
     <rect x="0" y="0" width="523" height="90" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
-    <text x="261" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Iruma-kun</text>
+    <text x="261" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Iruma-kun</text>
 
     <rect x="547" y="0" width="523" height="90" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
     <text x="808" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Kaguya-sama: Love is War</text>
 
     <rect x="1094" y="0" width="523" height="90" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
-    <text x="1355" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Dr. Stone</text>
+    <text x="1355" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Dr. Stone</text>
 
     <rect x="1641" y="0" width="523" height="90" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
-    <text x="1902" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Jujutsu Kaisen</text>
+    <text x="1902" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Jujutsu Kaisen</text>
   </g>
 
   <g transform="translate(2, 872)">
@@ -120,10 +120,10 @@
     <text x="261" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Assassination Classroom</text>
 
     <rect x="547" y="0" width="523" height="90" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
-    <text x="808" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Zombieland Saga</text>
+    <text x="808" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Zombieland Saga</text>
 
     <rect x="1094" y="0" width="523" height="90" rx="12" fill="#252431" stroke="#493D70" stroke-width="2" />
-    <text x="1355" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Chainsaw Man</text>
+    <text x="1355" y="55" font-family="Fira Code, monospace" font-size="31" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Chainsaw Man</text>
 
     <rect x="1641" y="0" width="523" height="90" rx="12" fill="url(#tagHighlight)" stroke="#8888CC" stroke-width="2" />
     <text x="1902" y="55" font-family="Fira Code, monospace" font-size="28" font-weight="bold" fill="#D8D9E5" text-anchor="middle">Vivy: Fluorite Eye's Song</text>
@@ -131,7 +131,7 @@
 
   
   <text x="14" y="1014" font-family="Fira Code, monospace" font-size="28" fill="none" stroke="#1E1E1E" stroke-width="7" stroke-linejoin="round">
-    · obvio hay más, pero al menos son las principales ·
+    · Obvio hay más, pero al menos son las principales .｡❅*⋆⍋*∞*｡*∞*⍋⋆*❅｡.·
   </text>
   <text x="14" y="1014" font-family="Fira Code, monospace" font-size="28" fill="#8888CC">
     · obvio hay más, pero al menos son las principales ·
