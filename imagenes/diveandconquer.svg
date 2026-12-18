@@ -1,0 +1,32 @@
+<svg width="800" height="28" viewBox="0 0 800 28" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="lineLeft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#252431" stop-opacity="0" />
+      <stop offset="50%" stop-color="#493D70" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#83BCEB" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="lineRight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8888CC" stop-opacity="1" />
+      <stop offset="50%" stop-color="#493D70" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#252431" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  
+  <line x1="20" y1="14" x2="358" y2="14" stroke="url(#lineLeft)" stroke-width="1.5" stroke-linecap="round" />
+  <line x1="442" y1="14" x2="780" y2="14" stroke="url(#lineRight)" stroke-width="1.5" stroke-linecap="round" />
+
+  
+  <circle cx="372" cy="14" r="1.8" fill="#8888CC">
+    <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="428" cy="14" r="1.8" fill="#83BCEB">
+    <animate attributeName="opacity" values="0.9;0.2;0.9" dur="2s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <text x="400" y="19" font-family="Fira Code, monospace" font-size="15" fill="#D8D9E5" text-anchor="middle">
+    ✦
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2.6s" repeatCount="indefinite" />
+  </text>
+</svg>
