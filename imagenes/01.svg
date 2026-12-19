@@ -1,0 +1,20 @@
+<svg width="480" height="52" viewBox="0 0 1070 116" xmlns="http://www.w3.org/2000/svg">
+  <text x="32" y="54" font-family="Fira Code, monospace" font-size="30" font-weight="bold"
+        fill="none" stroke="#1E1E1E" stroke-width="7" stroke-linejoin="round">01</text>
+  <text x="32" y="54" font-family="Fira Code, monospace" font-size="30" font-weight="bold" fill="#83BCEB">01</text>
+
+  <text x="102" y="50" font-family="Fira Code, monospace" font-size="30" font-weight="bold"
+        fill="none" stroke="#1E1E1E" stroke-width="8" stroke-linejoin="round">Beautiful Soldier</text>
+  <text x="102" y="50" font-family="Fira Code, monospace" font-size="30" font-weight="bold" fill="#D8D9E5">Beautiful Soldier</text>
+
+  <text x="102" y="84" font-family="Fira Code, monospace" font-size="23"
+        fill="none" stroke="#1E1E1E" stroke-width="6" stroke-linejoin="round">Minami</text>
+  <text x="102" y="84" font-family="Fira Code, monospace" font-size="23" fill="#8888CC">Minami</text>
+
+  <text x="1032" y="64" font-family="Fira Code, monospace" font-size="24" text-anchor="end"
+        fill="none" stroke="#1E1E1E" stroke-width="6" stroke-linejoin="round">▶</text>
+  <text x="1032" y="64" font-family="Fira Code, monospace" font-size="24" text-anchor="end" fill="#83BCEB">▶</text>
+
+  <line x1="28" y1="106" x2="1042" y2="106" stroke="#1E1E1E" stroke-width="4" opacity="0.55"/>
+  <line x1="28" y1="106" x2="1042" y2="106" stroke="#FFFFFF" stroke-width="1.8" opacity="0.8"/>
+</svg>
